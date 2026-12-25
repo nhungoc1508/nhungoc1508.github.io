@@ -12,6 +12,11 @@ html {
     opacity: 0;
 }
 
+a {
+    color: #558ab0;
+    transition: color 0.2s;
+}
+
 a:hover {
     color: #8bd0dd;
     text-decoration: none!important;
